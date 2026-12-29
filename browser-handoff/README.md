@@ -1,0 +1,1 @@
+The browser-handoff.sh script uses Caddy and Cloudflared, which you can refer to this [gist](https://gist.github.com/nimrnn/d44c9584dafe21419fef7123fcf10b37) on how to setup your environment so your agent won't have to figure out the problem itself and wasting tokens. :)
